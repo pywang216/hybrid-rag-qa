@@ -1,0 +1,26 @@
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*~
+
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Local application data
+chroma_db/
+chat_history/
+md5.txt
+*.log
+
+# Local evaluation database and intermediate runs
+/eval/chroma_snapshot/
+/eval/results/
+*.safetensors
+*.sqlite3
+weights/

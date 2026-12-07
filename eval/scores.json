@@ -1,0 +1,62 @@
+{
+  "Q001": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999,
+    "ContextRecall": 1.0
+  },
+  "Q002": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999,
+    "ContextRecall": 1.0
+  },
+  "Q003": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999666667,
+    "ContextRecall": 1.0
+  },
+  "Q004": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.99999999995,
+    "ContextRecall": 1.0
+  },
+  "Q005": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.99999999995,
+    "ContextRecall": 1.0
+  },
+  "Q006": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.8333333332916666,
+    "ContextRecall": 1.0
+  },
+  "Q007": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999,
+    "ContextRecall": 1.0
+  },
+  "Q008": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999,
+    "ContextRecall": 1.0
+  },
+  "Q009": {
+    "Faithfulness": 0.75,
+    "ContextPrecision": 0.9999999999666667,
+    "ContextRecall": 1.0
+  },
+  "Q010": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.99999999995,
+    "ContextRecall": 1.0
+  },
+  "Q011": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.99999999995,
+    "ContextRecall": 1.0
+  },
+  "Q012": {
+    "Faithfulness": 1.0,
+    "ContextPrecision": 0.9999999999,
+    "ContextRecall": 1.0
+  }
+}
